@@ -1,6 +1,7 @@
 # Java build output
 **/out/
 *.class
+.javafx-cache/
 
 # OS / IDE
 .DS_Store
