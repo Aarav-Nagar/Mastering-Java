@@ -36,8 +36,8 @@ This is not a dump of course assignments. Each folder is an original practice pr
 | 26 | `26-recursion-foundations` | recursion, base cases, call stack, recursive math/string methods | Added |
 | 27 | `27-recursive-data-structure-algorithms` | recursive array and linked-list algorithms | Added |
 | 28 | `28-javafx-foundations` | JavaFX scene graph, panes, controls, layout basics | Added |
-| 29 | `29-javafx-event-driven-apps` | JavaFX events, lambdas, layouts, app state | Next |
-| 30 | `30-mastering-java-capstone` | JavaFX capstone using OOP, generics, file I/O, exceptions, and recursion | Planned |
+| 29 | `29-javafx-event-driven-apps` | JavaFX events, lambdas, layouts, app state | Added |
+| 30 | `30-mastering-java-capstone` | JavaFX capstone using OOP, generics, file I/O, exceptions, and recursion | Next |
 
 ## Daily Rules
 
